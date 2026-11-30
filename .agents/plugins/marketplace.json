@@ -1,0 +1,20 @@
+{
+  "name": "mashmatrix",
+  "interface": {
+    "displayName": "Mashmatrix"
+  },
+  "plugins": [
+    {
+      "name": "mashmatrix-sheet",
+      "source": {
+        "source": "local",
+        "path": "./plugins/mashmatrix-sheet"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

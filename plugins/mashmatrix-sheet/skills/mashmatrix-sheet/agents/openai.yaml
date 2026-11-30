@@ -1,0 +1,6 @@
+interface:
+  display_name: "Mashmatrix Sheet"
+  short_description: "View and edit Mashmatrix Sheet"
+  default_prompt: "Use $mashmatrix-sheet to open Mashmatrix Sheet and sort the opportunities by amount."
+policy:
+  allow_implicit_invocation: true
