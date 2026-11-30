@@ -7,6 +7,7 @@
     "url": "https://www.mashmatrix.com/"
   },
   "homepage": "https://www.mashmatrix.com/",
+  "repository": "https://github.com/mashmatrix/msmx-sheet-chatgpt-plugin",
   "license": "MIT",
   "keywords": [
     "mashmatrix",
@@ -35,10 +36,13 @@
       "Read",
       "Write"
     ],
+    "websiteURL": "https://www.mashmatrix.com/",
     "defaultPrompt": [
       "Sort the opportunities in my sheet by amount, largest first",
       "Highlight the opportunities closing this month that have no next step",
       "Change the close date of the selected rows, and leave saving to me"
-    ]
+    ],
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
   }
 }
