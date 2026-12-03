@@ -2,7 +2,7 @@
 
 - [README (English)](./README.md)
 
-ChatGPT デスクトップアプリから、会話で [Mashmatrix Sheet](https://www.mashmatrix.co.jp/) を操作するためのプラグインです。ふだんの言葉で依頼すると、ChatGPT が、開いているブックとシートを操作します。
+ChatGPT デスクトップアプリから、会話で [Mashmatrix Sheet](https://www.mashmatrix.co.jp/) を操作するためのプラグインです。普段の言葉で依頼すると、ChatGPT が、開いているブックとシートを操作します。
 
 ## 依頼できること
 
