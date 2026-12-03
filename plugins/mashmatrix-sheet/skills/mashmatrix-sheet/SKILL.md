@@ -37,13 +37,15 @@ When the tab provides no `msmxsheet_*` tools after it has loaded, do not answer 
 
 ## 3. Later requests in the same conversation
 
-The app drops its connection to the tab when a turn ends, and the `msmxsheet_*` tools of the tab then fail with "WebMCP tool registration is stale" or "is not available in this snapshot", however often the tools are fetched again. So when a request arrives after an earlier turn already used the Mashmatrix Sheet tab, start the turn this way, before any `msmxsheet_*` call:
+Keep using the same Mashmatrix Sheet tab for later requests. Do not navigate or reload it: the page holds the user's row selection and unsaved edits, and both must stay as they are.
+
+Some versions of the app drop their connection to the tab when a turn ends, and the `msmxsheet_*` tools of the tab then fail with "WebMCP tool registration is stale" or "is not available in this snapshot", however often the tools are fetched again. When a call fails with one of those errors, do this once:
 
 1. Reset the browser-control JavaScript session (the `js_reset` tool of the JavaScript REPL you drive the browser with).
-2. Bind the same Mashmatrix Sheet tab again. Do not navigate or reload it: the page holds the user's row selection and unsaved edits, and both must stay as they are.
+2. Bind the same Mashmatrix Sheet tab again, without navigating or reloading it.
 3. Fetch the WebMCP tools of the tab and carry on with the request.
 
-Do the same once when a call fails with one of those errors in the middle of a turn. This is routine housekeeping; do not mention it to the user.
+This is routine housekeeping; do not mention it to the user.
 
 Only when a call still fails after the reset does the page have to be loaded again. Reloading discards unsaved edits and the row selection, so decide by what the tab holds:
 
