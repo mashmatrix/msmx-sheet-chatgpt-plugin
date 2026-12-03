@@ -28,11 +28,11 @@ The plugin tells ChatGPT:
 
 ## Install
 
-Use one of the two ways. Both start from **Plugins** in the sidebar of the ChatGPT desktop app.
+Add the plugin to the ChatGPT desktop app in one of two ways. The screens of the app change between versions; see the [ChatGPT documentation on plugins](https://learn.chatgpt.com/docs/plugins) for the current steps.
 
 ### From this repository
 
-Add this repository as a marketplace, then install **Mashmatrix Sheet** from it.
+Add this repository as a plugin marketplace, then install **Mashmatrix Sheet** from it.
 
 ```text
 mashmatrix/msmx-sheet-chatgpt-plugin
@@ -40,11 +40,7 @@ mashmatrix/msmx-sheet-chatgpt-plugin
 
 ### From a ZIP file
 
-Download `mashmatrix-sheet.zip` from the [latest release](https://github.com/mashmatrix/msmx-sheet-chatgpt-plugin/releases/latest) and upload it as a plugin archive.
-
-To update, upload the ZIP file of the new release as a new version.
-
-The upload is on the plugins screen of the ChatGPT (Work) view. The Codex view has no upload; add this repository as a marketplace there.
+Download `mashmatrix-sheet.zip` from the [latest release](https://github.com/mashmatrix/msmx-sheet-chatgpt-plugin/releases/latest) and upload it as a plugin. To update, upload the ZIP file of the new release.
 
 ## Use
 

@@ -28,11 +28,11 @@ ChatGPT デスクトップアプリから、会話で [Mashmatrix Sheet](https:/
 
 ## インストール
 
-次のどちらかの方法で行います。どちらも、ChatGPT デスクトップアプリのサイドバーの「プラグイン」から始めます。
+次のどちらかの方法で、ChatGPT デスクトップアプリにプラグインを追加します。アプリの画面はバージョンによって変わるため、操作の手順は [ChatGPT のプラグインのドキュメント](https://learn.chatgpt.com/docs/plugins)を参照してください。
 
 ### このリポジトリから
 
-「マーケットプレイスを追加」でこのリポジトリを登録し、**Mashmatrix Sheet** をインストールします。
+このリポジトリをプラグインのマーケットプレイスとして追加し、**Mashmatrix Sheet** をインストールします。
 
 ```text
 mashmatrix/msmx-sheet-chatgpt-plugin
@@ -40,11 +40,7 @@ mashmatrix/msmx-sheet-chatgpt-plugin
 
 ### ZIP ファイルから
 
-[最新のリリース](https://github.com/mashmatrix/msmx-sheet-chatgpt-plugin/releases/latest)から `mashmatrix-sheet.zip` をダウンロードし、「プラグインアーカイブをアップロード」で選びます。
-
-更新するときは、新しいリリースの ZIP ファイルをアップロードします。
-
-アップロードは、ChatGPT（Work）の側のプラグインの画面にあります。Codex の側の画面にはアップロードが無いので、このリポジトリをマーケットプレイスとして追加してください。
+[最新のリリース](https://github.com/mashmatrix/msmx-sheet-chatgpt-plugin/releases/latest)から `mashmatrix-sheet.zip` をダウンロードし、プラグインとしてアップロードします。更新するときは、新しいリリースの ZIP ファイルをアップロードします。
 
 ## 使い方
 
