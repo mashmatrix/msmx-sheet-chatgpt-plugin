@@ -44,6 +44,8 @@ Download `mashmatrix-sheet.zip` from the [latest release](https://github.com/mas
 
 To update, upload the ZIP file of the new release as a new version.
 
+The upload is on the plugins screen of the ChatGPT (Work) view. The Codex view has no upload; add this repository as a marketplace there.
+
 ## Use
 
 Ask ChatGPT about your records. For example:

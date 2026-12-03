@@ -1,6 +1,6 @@
 {
   "name": "mashmatrix-sheet",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Work with Salesforce records in Mashmatrix Sheet: open the app in the in-app browser and sort, review, mark, or prepare edits to its books and sheets of live Salesforce data.",
   "author": {
     "name": "Mashmatrix",
