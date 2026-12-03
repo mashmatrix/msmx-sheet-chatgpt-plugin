@@ -1,6 +1,6 @@
 ---
 name: mashmatrix-sheet
-description: Use when the user asks to make, organize, filter, group, sort, highlight, summarize, or change a sheet or book of Salesforce records — opportunities, accounts, cases, leads, contacts, tasks, forecasts — or mentions Mashmatrix Sheet, even when the app is not named. These sheets are live Salesforce data in the Mashmatrix Sheet web app, not spreadsheet files; do not create xlsx or csv files for them. Not for spreadsheet files the user asks for explicitly (Excel, CSV, Google Sheets).
+description: Use when the user asks to make, organize, filter, group, sort, highlight, summarize, or change a sheet or book of Salesforce records — opportunities, accounts, cases, leads, contacts, tasks, forecasts — or mentions Mashmatrix Sheet, even when the app is not named. These sheets are live Salesforce data in the Mashmatrix Sheet web app, not spreadsheet files; do not create xlsx or csv files for them. Spreadsheet files the user asks for explicitly (Excel, CSV, Google Sheets) are made with other skills. Use this skill whenever Mashmatrix Sheet is opened or read for any purpose, including to get its records for such a file.
 ---
 
 # Mashmatrix Sheet
@@ -30,6 +30,8 @@ If the page shows a Salesforce login, let the user sign in; do not enter credent
 Once the page has loaded, it provides WebMCP tools named `msmxsheet_*`. Do the start-up in a single script: bind the Mashmatrix Sheet tab, fetch its WebMCP tools as the Browser plugin describes, then call `msmxsheet_getSkill` with no arguments and `msmxsheet_listBooks`, and print both results. `navigation.focusedBookId` in the result of `msmxsheet_listBooks` is the book open on screen. The guides from `msmxsheet_getSkill` explain what the app's screen and tools mean and how to reach a goal with them; follow them for the work itself.
 
 Act through these tools rather than by clicking or scripting the page. If no tool covers a step, tell the user what is left for them to do in the app.
+
+To get records out of Mashmatrix Sheet for another purpose, such as a file, read them with `msmxsheet_readSheet`; do not look for a download or export feature on the page.
 
 When the tab provides no `msmxsheet_*` tools after it has loaded, do not answer from what the screen shows and do not do the work by clicking. Check that the tab is the top-level app page of section 1; when it is and the tools are still missing, tell the user that the tools of Mashmatrix Sheet are not available in this org (an administrator turns them on in the Mashmatrix admin console) and stop. When you describe how the user can do the step by hand, keep to the menus and buttons you can see on the page; do not write steps you cannot confirm there.
 
