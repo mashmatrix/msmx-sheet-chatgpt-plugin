@@ -1,0 +1,45 @@
+name: Check
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+env:
+  PLUGIN_DIR: plugins/mashmatrix-sheet
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      - name: Check that the plugin files are valid JSON
+        run: jq empty .agents/plugins/marketplace.json "$PLUGIN_DIR/.codex-plugin/plugin.json"
+      # The app updates an installed plugin only when its version changes, so
+      # a change to the plugin that keeps the version reaches no one.
+      - name: Check that a changed plugin has a higher version
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          manifest="$PLUGIN_DIR/.codex-plugin/plugin.json"
+          base="origin/$BASE_REF"
+          new=$(jq -r .version "$manifest")
+          old=$(git show "$base:$manifest" | jq -r .version)
+          if ! [[ "$new" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "::error file=$manifest::The version \"$new\" is not of the form 1.2.3."
+            exit 1
+          fi
+          if [ "$new" = "$old" ]; then
+            if ! git diff --quiet "$base" HEAD -- "$PLUGIN_DIR"; then
+              echo "::error file=$manifest::The plugin changed but its version is still $new. Raise the version to publish the change."
+              exit 1
+            fi
+            exit 0
+          fi
+          if [ "$(printf '%s\n%s\n' "$old" "$new" | sort -V | tail -n 1)" != "$new" ]; then
+            echo "::error file=$manifest::The version $new is not above $old."
+            exit 1
+          fi
