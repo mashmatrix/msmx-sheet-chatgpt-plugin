@@ -1,0 +1,40 @@
+name: Release
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+concurrency: release
+
+env:
+  PLUGIN_DIR: plugins/mashmatrix-sheet
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      # The version in plugin.json decides the release: a push that leaves it
+      # unchanged finds its release already there and makes nothing.
+      - name: Release the version of the plugin unless it is released
+        run: |
+          version=$(jq -r .version "$PLUGIN_DIR/.codex-plugin/plugin.json")
+          if ! [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "::error::The version \"$version\" is not of the form 1.2.3."
+            exit 1
+          fi
+          tag="v$version"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "$tag is already released."
+            exit 0
+          fi
+          archive="$RUNNER_TEMP/$(basename "$PLUGIN_DIR").zip"
+          (cd "$PLUGIN_DIR" && zip -r -q "$archive" . -x '*.DS_Store')
+          gh release create "$tag" "$archive" \
+            --target "$GITHUB_SHA" --title "$version" --generate-notes
