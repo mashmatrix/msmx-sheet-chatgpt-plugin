@@ -44,7 +44,7 @@ Download `mashmatrix-sheet.zip` from the [latest release](https://github.com/mas
 
 ## Use
 
-Ask ChatGPT about the records in your sheets. For example:
+Ask ChatGPT about your records. For example:
 
 - Sort the opportunities in my sheet by amount, largest first
 - Highlight the opportunities closing this month that have no next step
@@ -56,7 +56,7 @@ ChatGPT opens Mashmatrix Sheet in the in-app browser. When it cannot tell which 
 
 - Edited cells stay unsaved on screen until you press Save. ChatGPT does not press Save or Revert for you.
 - When you have Mashmatrix Sheet open in a Lightning page, ChatGPT opens it again in a new tab and works there. What you selected or edited without saving in the Lightning page is not carried over.
-- When ChatGPT cannot tell whether a request is for Mashmatrix Sheet (such as "tidy up this sheet"), it asks you.
+- When a request does not say which sheet it means (such as "tidy up this sheet"), ChatGPT may not use Mashmatrix Sheet. Name it in the request, such as "tidy up this sheet in Mashmatrix Sheet".
 - ChatGPT cannot create a book or a sheet, or add columns. Do that in Mashmatrix Sheet.
 - When the tools are not available in your org, ChatGPT tells you so and stops.
 

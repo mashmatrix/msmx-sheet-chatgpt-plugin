@@ -1,6 +1,6 @@
 ---
 name: mashmatrix-sheet
-description: Use when the user asks to read, sort, filter, group, highlight, select, or edit the records in a book or sheet of Mashmatrix Sheet, asks about what a Mashmatrix Sheet tab shows, or mentions Mashmatrix Sheet. These books and sheets are live Salesforce data in the Mashmatrix Sheet web app, not spreadsheet files; do not create xlsx or csv files for them. Also use it when a request about a "sheet" or "book" could mean Mashmatrix Sheet but is unclear, so that the user can be asked. Not for requests about Salesforce records that name no sheet or book, nor for a Salesforce page (list view, report, dashboard, record page, Setup). Spreadsheet files the user asks for explicitly (Excel, CSV, Google Sheets) are made with other skills. Use this skill whenever Mashmatrix Sheet is opened or read for any purpose, including to get its records for such a file.
+description: Use when the user asks to organize, filter, group, sort, highlight, summarize, or change a sheet or book of Salesforce records — opportunities, accounts, cases, leads, contacts, tasks, forecasts — or mentions Mashmatrix Sheet, even when the app is not named. These sheets are live Salesforce data in the Mashmatrix Sheet web app, not spreadsheet files; do not create xlsx or csv files for them. Spreadsheet files the user asks for explicitly (Excel, CSV, Google Sheets) are made with other skills. Also use it when a request about a "sheet" or "book" could mean Mashmatrix Sheet but is unclear, or asks to create a book or sheet, so that the user can be asked or told. Use this skill whenever Mashmatrix Sheet is opened or read for any purpose, including to get its records for such a file.
 ---
 
 # Mashmatrix Sheet
@@ -9,15 +9,17 @@ Mashmatrix Sheet is a web app that shows live Salesforce records as _books_ made
 
 ## 1. Confirm the request is for Mashmatrix Sheet
 
-Go on when the user names Mashmatrix Sheet, the request is about a book or sheet of Salesforce records, or it is about what a Mashmatrix Sheet tab shows, such as its selected rows.
+Go on when the user names Mashmatrix Sheet, or the request is about a sheet or book of Salesforce records, records to be sorted, filtered, grouped, highlighted, or edited, records to be put in a file, or what a Mashmatrix Sheet tab shows, such as its selected rows. A Salesforce record request that names no sheet or book is one of these; go on without asking.
 
-When the request could equally mean something else, ask one short question before doing anything, and offer the readings that fit, for example:
+When a request about a "sheet" or "book" could equally mean something else, ask one short question before doing anything, and offer the readings that fit, for example:
 
 - a book or sheet in Mashmatrix Sheet
 - a spreadsheet file (Excel, CSV) or Google Sheets
-- Salesforce records themselves, or a Salesforce page (list view, report, record page)
+- a Salesforce page (list view, report, record page)
 
 If the user picks something other than Mashmatrix Sheet, stop using this skill and handle the request that way.
+
+Creating a book or a sheet, or adding columns, is done in Mashmatrix Sheet itself; the tools cannot do it. Tell the user so instead of opening the app for it.
 
 ## 2. Find or open the app
 
