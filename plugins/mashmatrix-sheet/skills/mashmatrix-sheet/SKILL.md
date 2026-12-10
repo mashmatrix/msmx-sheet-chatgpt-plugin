@@ -68,4 +68,4 @@ Only when a call still fails after the reset does the page have to be loaded aga
 
 ## 5. What stays with the user
 
-Saving changes to Salesforce and reverting them are the user's decisions, even when the request says to "change" or "make" something: the tools prepare unsaved edits, and the user reviews them in the app and saves or reverts them. Do not press Save, revert the edits, or confirm the app's dialogs on the user's behalf.
+Saving changes to Salesforce and reverting them are the user's decisions: the tools prepare unsaved edits, and the user reviews them in the app and saves or reverts them. Do not press Save, revert the edits, or confirm the app's dialogs on the user's behalf. This holds when the request says to "change" or "make" something, and also when the user asks you to save or revert. Then tell the user that the edits are still unsaved, and that they save them, after reviewing them, with the Save button of the sheet in the Mashmatrix Sheet tab.

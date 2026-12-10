@@ -11,14 +11,14 @@ A plugin that lets the ChatGPT desktop app work with [Mashmatrix Sheet](https://
 - Sort and filter the records of a sheet, and group its rows.
 - Add and remove conditional formats, to color the records that meet a condition.
 - Highlight or select the records you want to look at.
-- Edit cell values in many records at once, including lookup columns. The edits stay unsaved until you press Save.
+- Edit cell values in many records at once, including lookup columns. The edits stay unsaved until Save is pressed.
 
 The plugin tells ChatGPT:
 
 - which requests are for Mashmatrix Sheet,
 - how to open Mashmatrix Sheet in the in-app browser,
 - to work through the tools Mashmatrix Sheet provides, not by clicking the screen or reading its text,
-- to leave Save and Revert to you.
+- to leave Save and Revert to you, even when you ask it to save.
 
 ## Requirements
 
@@ -54,7 +54,7 @@ ChatGPT opens Mashmatrix Sheet in the in-app browser. When it cannot tell which 
 
 ## Notes
 
-- Edited cells stay unsaved on screen until you press Save. ChatGPT does not press Save or Revert for you.
+- Edited cells stay unsaved on screen until Save is pressed. ChatGPT is told not to press Save or Revert, even when you ask it to. This is an instruction, not a guarantee: ChatGPT works in the same screen you use, so it can still press them. Review the edits yourself before you save.
 - When you have Mashmatrix Sheet open in a Lightning page, ChatGPT opens it again in a new tab and works there. What you selected or edited without saving in the Lightning page is not carried over.
 - When a request does not say which sheet it means (such as "tidy up this sheet"), ChatGPT may not use Mashmatrix Sheet. Name it in the request, such as "tidy up this sheet in Mashmatrix Sheet".
 - ChatGPT cannot create a book or a sheet, or add columns. Do that in Mashmatrix Sheet.
