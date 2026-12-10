@@ -2,7 +2,7 @@
 
 - [README (English)](./README.md)
 
-ChatGPT デスクトップアプリから、会話で [Mashmatrix Sheet](https://www.mashmatrix.co.jp/) を操作するためのプラグインです。ふだんの言葉で依頼すると、ChatGPT が、開いているブックとシートを操作します。
+ChatGPT デスクトップアプリから、会話で [Mashmatrix Sheet](https://www.mashmatrix.co.jp/) を操作するためのプラグインです。普段の言葉で依頼すると、ChatGPT が、開いているブックとシートを操作します。
 
 ## 依頼できること
 
@@ -56,6 +56,8 @@ ChatGPT が、内蔵ブラウザで Mashmatrix Sheet を開きます。どの Sa
 
 - 編集したセルは、「保存」を押すまで未保存のまま画面に残ります。ChatGPT は、「保存」も「元に戻す」も押しません。
 - Lightning のページで Mashmatrix Sheet を開いている場合、ChatGPT は新しいタブで開き直して操作します。Lightning のページで選んでいた行や、未保存の編集は、引き継がれません。
+- どのシートのことか分からない依頼（「このシートを整理して」など）では、Mashmatrix Sheet が使われないことがあります。「Mashmatrix Sheet の」と添えて依頼してください。
+- ブックやシートの作成、列の追加はできません。Mashmatrix Sheet で行ってください。
 - 組織でツールが使えないときは、ChatGPT はその旨を伝えて止まります。
 
 ## ライセンス

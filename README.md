@@ -56,6 +56,8 @@ ChatGPT opens Mashmatrix Sheet in the in-app browser. When it cannot tell which 
 
 - Edited cells stay unsaved on screen until you press Save. ChatGPT does not press Save or Revert for you.
 - When you have Mashmatrix Sheet open in a Lightning page, ChatGPT opens it again in a new tab and works there. What you selected or edited without saving in the Lightning page is not carried over.
+- When a request does not say which sheet it means (such as "tidy up this sheet"), ChatGPT may not use Mashmatrix Sheet. Name it in the request, such as "tidy up this sheet in Mashmatrix Sheet".
+- ChatGPT cannot create a book or a sheet, or add columns. Do that in Mashmatrix Sheet.
 - When the tools are not available in your org, ChatGPT tells you so and stops.
 
 ## License
