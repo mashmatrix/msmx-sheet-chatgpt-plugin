@@ -1,6 +1,6 @@
 {
   "name": "mashmatrix-sheet",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "description": "Work with Salesforce records in Mashmatrix Sheet: open the app in the in-app browser and sort, review, mark, or prepare edits to its books and sheets of live Salesforce data.",
   "author": {
     "name": "Mashmatrix",
@@ -28,7 +28,7 @@
   "interface": {
     "displayName": "Mashmatrix Sheet",
     "shortDescription": "View and edit Mashmatrix Sheet",
-    "longDescription": "Mashmatrix Sheet shows live Salesforce records as books and sheets in a web app. Ask in plain words to sort and review the sheets you have open, mark the rows that need attention, or prepare edits to many records at once. The agent works in Mashmatrix Sheet through the tools the app provides, and leaves saving to you: every change is shown on screen as an unsaved edit until you save it. Requires the ChatGPT desktop app and Mashmatrix Sheet installed in your Salesforce org with agent tools turned on.",
+    "longDescription": "Mashmatrix Sheet shows live Salesforce records as books and sheets in a web app. Ask in plain words to sort and review the sheets you have open, mark the rows that need attention, or prepare edits to many records at once. The agent works in Mashmatrix Sheet through the tools the app provides, and is told to leave saving to you: changes are shown on screen as unsaved edits for you to review and save. Requires the ChatGPT desktop app and Mashmatrix Sheet installed in your Salesforce org with agent tools turned on.",
     "developerName": "Mashmatrix",
     "category": "Productivity",
     "capabilities": [
